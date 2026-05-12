@@ -1,16 +1,67 @@
-## Hi there 👋
+# Hi, I'm Narayani Maity 👋
 
-<!--
-**Narayani-Maity/Narayani-Maity** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Data Analyst | Business Intelligence Enthusiast
 
-Here are some ideas to get you started:
+I am a Data Analytics professional with experience in:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- SQL
+- Power BI
+- Excel
+- Data Cleaning
+- Dashboard Development
+- Business Reporting
+- Payroll & Implementation Operations
+
+I enjoy transforming raw data into meaningful insights and building dashboards that support business decisions.
+
+---
+
+## Skills
+
+### Data Analytics
+- SQL
+- Power BI
+- Excel
+- DAX
+- Power Query
+- Data Visualization
+- Data Cleaning
+- Business Analysis
+
+### Tools & Platforms
+- MySQL
+- Power BI Service
+- Excel
+- GitHub
+- ChatGPT
+- Claude AI
+
+---
+
+## Featured Projects
+
+### Sales & Finance Analytics Dashboard
+- Built interactive Power BI dashboards
+- Used DAX for KPI calculations
+- Developed sales, finance, marketing, and executive views
+- Performed data cleaning using Power Query
+
+### HR & Payroll Operations Analytics
+- Worked on payroll implementation workflows
+- Managed reporting and operational processes
+- Collaborated with cross-functional stakeholders
+
+---
+
+## Certifications
+
+- SQL Beginner to Advanced for Data Professionals – Codebasics
+- Power BI Projects
+- Data Analytics Learning Path
+
+---
+
+## Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/narayani-maity/
+- GitHub: https://github.com/Narayani-Maity
